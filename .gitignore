@@ -1,0 +1,38 @@
+# Variáveis de ambiente — nunca versionar credenciais
+.env
+*.docx
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Playwright
+/playwright/.auth/
+
+# Outputs gerados — não precisam ir para o repositório
+challenge_1/output/*.txt
+challenge_1/output/*.csv
+
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
